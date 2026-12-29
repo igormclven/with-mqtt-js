@@ -2,7 +2,7 @@
 
 Laboratorio MQTT en español construido con Next.js 16 y MQTT.js 5. Incluye una consola completa, un broker demo en memoria, dispositivos simulados y una guía práctica para aprender y reutilizar la plantilla.
 
-Sitio de producción: [https://with-mqtt-js.vercel.app](https://with-mqtt-js.vercel.app)
+Sitio de producción: [https://with-mqtt-js-two.vercel.app](https://with-mqtt-js-two.vercel.app)
 
 ## Stack
 
@@ -65,7 +65,7 @@ Copia `.env.example` a `.env.local` solo si quieres cambiar los valores por defe
 
 | Variable               | Obligatoria | Descripción                                                                                  |
 | ---------------------- | ----------- | -------------------------------------------------------------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL` | No          | URL canónica del sitio. Por defecto `https://with-mqtt-js.vercel.app`.                       |
+| `NEXT_PUBLIC_SITE_URL` | No          | URL canónica del sitio. Por defecto `https://with-mqtt-js-two.vercel.app`.                   |
 | `NEXT_PUBLIC_MQTT_URI` | No          | URL inicial del formulario de broker real. Por defecto `wss://test.mosquitto.org:8081/mqtt`. |
 
 Ambas variables son públicas: Next.js las incrusta en el JavaScript del cliente. Nunca pongas secretos en variables `NEXT_PUBLIC_*`.

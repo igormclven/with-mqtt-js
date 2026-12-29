@@ -81,7 +81,7 @@ const client = module.connect(this.config.url, options);
 // En el navegador, MQTT.js usa su build para WebSocket (ws/wss)` + "\n";
 
 const ENV_SNIPPET = `# .env.local
-NEXT_PUBLIC_SITE_URL="https://with-mqtt-js.vercel.app"
+NEXT_PUBLIC_SITE_URL="https://with-mqtt-js-two.vercel.app"
 NEXT_PUBLIC_MQTT_URI="wss://test.mosquitto.org:8081/mqtt"`;
 
 const TOPIC_EXAMPLES = [

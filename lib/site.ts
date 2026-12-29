@@ -1,7 +1,7 @@
 export const SITE_NAME = "MQTT Lab";
 export const SITE_TAGLINE = "Laboratorio MQTT en el navegador";
 export const SITE_LOCALE = "es_ES";
-export const DEFAULT_SITE_URL = "https://with-mqtt-js.vercel.app";
+export const DEFAULT_SITE_URL = "https://with-mqtt-js-two.vercel.app";
 export const SITE_DESCRIPTION =
   "Plantilla Next.js 16 con MQTT.js 5: consola MQTT, broker demo local, dispositivos simulados y una guía completa en español.";
 
