@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 import { expectNoHorizontalOverflow, setTheme } from "./helpers";
 
-const CANONICAL_BASE = "https://with-mqtt-js.vercel.app";
+const CANONICAL_BASE = "https://with-mqtt-js-two.vercel.app";
 
 const PAGES = [
   {
@@ -89,7 +89,7 @@ test.describe("Sitio, navegación y SEO", () => {
     expect(robots.status()).toBe(200);
     const robotsText = await robots.text();
     expect(robotsText).toContain("User-Agent: *");
-    expect(robotsText).toContain("Sitemap: https://with-mqtt-js.vercel.app/sitemap.xml");
+    expect(robotsText).toContain("Sitemap: https://with-mqtt-js-two.vercel.app/sitemap.xml");
 
     const sitemap = await request.get("/sitemap.xml");
     expect(sitemap.status()).toBe(200);
