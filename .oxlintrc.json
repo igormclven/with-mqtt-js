@@ -1,0 +1,13 @@
+{
+  "plugins": ["typescript", "react", "nextjs", "jsx-a11y"],
+  "categories": {
+    "correctness": "error"
+  },
+  "rules": {
+    "react/react-in-jsx-scope": "off",
+    "jsx-a11y/no-noninteractive-tabindex": [
+      "error",
+      { "tags": ["pre", "ol", "section"], "roles": [] }
+    ]
+  }
+}
